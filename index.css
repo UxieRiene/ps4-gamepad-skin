@@ -1,0 +1,487 @@
+/*BEGIN PS4 Controller Styling*/
+.controller.ds4 {
+    background: url(ps4-assets/base.svgz);
+    height: 598px;
+    width: 806px;
+    /*    margin-left: -403px;
+        margin-top: -280px;*/
+}
+
+.ds4.disconnected {
+    background: url(ps4-assets/disconnected.svgz);
+}
+
+.ds4.disconnected div {
+    display: none;
+}
+
+.ds4 .triggers {
+    width: 588px;
+    height: 90px;
+    position: absolute;
+    left: 109px;
+}
+
+.ds4 .trigger {
+    width: 99px;
+    height: 100%;
+    background: url(ps4-assets/triggers.svgz);
+    opacity: 0;
+}
+
+.ds4 .trigger.left {
+    float: left;
+}
+
+.ds4 .trigger.right {
+    float: right;
+    background-position-x: 99px;
+}
+
+.ds4 .bumper {
+    width: 99px;
+    height: 23px;
+    background: url(ps4-assets/bumper.svgz) no-repeat;
+    opacity: 0;
+}
+
+.ds4 .bumpers {
+    position: absolute;
+    width: 588px;
+    height: 23px;
+    left: 109px;
+    top: 94px;
+}
+
+.ds4 .bumper.pressed {
+    opacity: 1;
+}
+
+.ds4 .bumper.left {
+    /* -webkit-transform: rotateY(180deg); */
+    /* transform: rotateY(180deg); */
+    float: left;
+}
+
+.ds4 .bumper.right {
+    float: right;
+    transform: rotateY(180deg);
+}
+
+.ds4 .touchpad {
+    width: 262px;
+    height: 151px;
+    position: absolute;
+    left: 272px;
+    top: 122px;
+}
+
+.ds4 .touchpad.pressed {
+    background: url(ps4-assets/touchpad.svgz) no-repeat center;
+}
+
+.ds4 .meta {
+    width: 42px;
+    height: 42px;
+    position: absolute;
+    left: 382px;
+    bottom: 216px;
+}
+
+.ds4 .meta.pressed {
+    background: url(ps4-assets/meta.svgz) no-repeat center;
+}
+
+/*Not needed, but I like keeping them here for posterity*/
+/*.ds4 .quadrant{
+position: absolute;
+background: url(ps4-assets/player-n.svgz);
+height: 17px;
+width: 111px;
+top: 140px;
+left: 240px;
+}
+.ds4 .p0{
+background-position: 0 -6px;
+}
+.ds4 .p1{
+background-position: 0 -28px;
+}
+.ds4 .p2{
+background-position: 0 -49px;
+}
+.ds4 .p3{
+background-position: 0 -70px;
+}*/
+.ds4 .arrows {
+    position: absolute;
+    width: 352px;
+    height: 46px;
+    top: 142px;
+    left: 227px;
+}
+
+.ds4 .back, .ds4 .start {
+    background: url(ps4-assets/start.svgz);
+    width: 28px;
+    height: 46px;
+    opacity: 0;
+}
+
+.ds4 .back.pressed, .ds4 .start.pressed {
+    /* background-position-y: -21px; */
+    /* margin-top: 2px; */
+    opacity: 1;
+}
+
+.ds4 .back {
+    float: left;
+    /* width: 28px; */
+}
+
+.ds4 .start {
+    float: right;
+    /* width: 28px; */
+    background-position: 28px 0;
+}
+
+.ds4 .abxy {
+    position: absolute;
+    width: 170px;
+    height: 171px;
+    top: 159px;
+    left: 567px;
+}
+
+.ds4 .button {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    background: url(ps4-assets/face.svgz);
+}
+
+.ds4 .button.pressed {
+    background-position-y: 55px;
+    /* margin-top: 5px; */
+}
+
+.ds4 .a {
+    background-position: 0 0;
+    bottom: 0;
+    left: 58px;
+}
+
+.ds4 .b {
+    background-position: -57px 0;
+    top: 58px;
+    right: 0px;
+}
+
+.ds4 .x {
+    background-position: -113px 0;
+    top: 58px;
+}
+
+.ds4 .y {
+    background-position: 55px 0;
+    left: 58px;
+}
+
+.ds4 .sticks {
+    position: absolute;
+    width: 361px;
+    height: 105px;
+    top: 308px;
+    left: 228px;
+}
+
+.ds4 .stick {
+    position: absolute;
+    background: url(ps4-assets/sticks.svgz);
+    height: 94px;
+    width: 94px;
+}
+
+.ds4 .stick.pressed.left {
+    background-position-x: -96px;
+}
+
+.ds4 .stick.pressed.right {
+    background-position-x: -192px;
+}
+
+.ds4 .stick.left {
+    top: 0;
+    left: 0;
+}
+
+.ds4 .stick.right {
+    top: calc(100% - 105px);
+    left: calc(100% - 105px);
+}
+
+.ds4 .dpad {
+    position: absolute;
+    width: 125px;
+    height: 126px;
+    top: 181px;
+    left: 92px;
+}
+
+.ds4 .face {
+    background: url(ps4-assets/dpad.svgz);
+    position: absolute;
+}
+
+.ds4 .face.up, .ds4 .face.down {
+    width: 36px;
+    height: 52px;
+}
+
+.ds4 .face.left, .ds4 .face.right {
+    width: 52px;
+    height: 36px;
+}
+
+.ds4 .face.up {
+    left: 44px;
+    top: 0;
+    background-position: -37px 0px;
+}
+
+.ds4 .face.down {
+    left: 44px;
+    bottom: 0;
+    background-position: 0px 0;
+}
+
+.ds4 .face.left {
+    top: 45px;
+    left: 0;
+    background-position: 104px 0;
+}
+
+.ds4 .face.right {
+    top: 45px;
+    right: 0px;
+    background-position: 52px 0;
+}
+
+.ds4 .face.pressed {
+    /* margin-top: 5px; */
+    background-position-y: 52px;
+}
+
+.ds4.half {
+    margin-top: -300px;
+}
+
+/*END PS4 Controller Styling*/
+
+
+/* ==========================================================================
+   CUSTOM VTUBER SKIN — CHARCOAL / LAVENDER / SAKURA
+   Appended visual overrides for the original Gamepad Viewer PS4 stylesheet.
+   Original dimensions, positions, sprite URLs, and state selectors retained.
+   Keep the accompanying ps4-assets folder beside this CSS file when hosting.
+   ========================================================================== */
+
+/* Controller shell: tint the existing shell silhouette where CSS masking is
+   supported. If the browser cannot mask SVGZ, the original shell remains. */
+.controller.ds4 {
+    position: relative;
+    isolation: isolate;
+}
+
+.controller.ds4::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        145deg,
+        #39364d 0%,
+        #2b293b 38%,
+        #23222e 68%,
+        #171620 100%
+    );
+    -webkit-mask-image: url(ps4-assets/base.svgz);
+    mask-image: url(ps4-assets/base.svgz);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    opacity: 0.94;
+}
+
+/* Keep the original disconnected artwork and behaviour intact. */
+.ds4.disconnected {
+    background-image: url(ps4-assets/disconnected.svgz);
+}
+
+/* Trigger surfaces: twilight violet at rest, bright iris while pulled. */
+.ds4 .trigger {
+    filter: sepia(0.24) saturate(1.35) hue-rotate(222deg) brightness(0.88);
+    transition: filter 120ms ease, opacity 70ms linear;
+}
+
+.ds4 .trigger.left,
+.ds4 .trigger.right {
+    border-radius: 12px 12px 5px 5px;
+}
+
+.ds4 .trigger[style*="opacity"],
+.ds4 .trigger:hover {
+    filter: sepia(0.18) saturate(1.7) hue-rotate(222deg) brightness(1.12)
+        drop-shadow(0 0 5px rgba(167, 139, 250, 0.48));
+}
+
+/* Bumpers: retain the original opacity-driven press detection. */
+.ds4 .bumper {
+    filter: sepia(0.3) saturate(1.55) hue-rotate(222deg) brightness(0.95);
+    transition: filter 100ms ease, opacity 70ms linear;
+}
+
+.ds4 .bumper.pressed {
+    filter: sepia(0.12) saturate(1.9) hue-rotate(222deg) brightness(1.22)
+        drop-shadow(0 0 6px rgba(167, 139, 250, 0.7));
+}
+
+/* Touchpad: translucent lavender panel with a fine lilac rim. */
+.ds4 .touchpad {
+    box-sizing: border-box;
+    border: 2px solid rgba(216, 200, 245, 0.78);
+    border-radius: 15px;
+    background: linear-gradient(
+        145deg,
+        rgba(216, 200, 245, 0.16),
+        rgba(155, 124, 230, 0.10) 58%,
+        rgba(247, 184, 204, 0.10)
+    );
+    box-shadow:
+        inset 0 1px 10px rgba(232, 226, 247, 0.16),
+        0 0 9px rgba(155, 124, 230, 0.12);
+    transition: box-shadow 120ms ease, border-color 120ms ease;
+}
+
+.ds4 .touchpad.pressed {
+    background-image:
+        url(ps4-assets/touchpad.svgz),
+        linear-gradient(145deg, rgba(216, 200, 245, 0.30), rgba(155, 124, 230, 0.18));
+    background-repeat: no-repeat, no-repeat;
+    background-position: center, center;
+    border-color: #d8c8f5;
+    box-shadow:
+        inset 0 0 16px rgba(216, 200, 245, 0.34),
+        0 0 12px rgba(167, 139, 250, 0.52);
+}
+
+/* PS/meta button: soft sakura/lilac highlight on activation. */
+.ds4 .meta {
+    border-radius: 50%;
+    transition: filter 120ms ease, box-shadow 120ms ease;
+}
+
+.ds4 .meta.pressed {
+    filter: brightness(1.2) saturate(1.25)
+        drop-shadow(0 0 7px rgba(247, 184, 204, 0.72));
+}
+
+/* Share and Options: quiet lavender at rest, brighter when pressed. */
+.ds4 .back,
+.ds4 .start {
+    filter: sepia(0.22) saturate(1.45) hue-rotate(220deg) brightness(0.96);
+    transition: filter 100ms ease, opacity 70ms linear;
+}
+
+.ds4 .back.pressed,
+.ds4 .start.pressed {
+    filter: sepia(0.12) saturate(1.8) hue-rotate(220deg) brightness(1.2)
+        drop-shadow(0 0 5px rgba(247, 184, 204, 0.6));
+}
+
+/* Face buttons. Keep each original sprite crop and pressed Y-offset intact.
+   Filters tint the existing sprite artwork rather than replacing its geometry. */
+.ds4 .button {
+    border-radius: 50%;
+    transition: filter 100ms ease, transform 80ms ease;
+}
+
+.ds4 .a {
+    filter: sepia(0.28) saturate(1.75) hue-rotate(158deg) brightness(1.12);
+}
+
+.ds4 .b {
+    filter: sepia(0.34) saturate(1.9) hue-rotate(286deg) brightness(1.08);
+}
+
+.ds4 .x {
+    filter: sepia(0.25) saturate(1.8) hue-rotate(228deg) brightness(1.12);
+}
+
+.ds4 .y {
+    filter: sepia(0.38) saturate(1.55) hue-rotate(92deg) brightness(1.12);
+}
+
+.ds4 .a.pressed {
+    filter: sepia(0.2) saturate(2.0) hue-rotate(158deg) brightness(1.28)
+        drop-shadow(0 0 7px rgba(125, 211, 252, 0.78));
+}
+
+.ds4 .b.pressed {
+    filter: sepia(0.2) saturate(2.1) hue-rotate(286deg) brightness(1.25)
+        drop-shadow(0 0 7px rgba(244, 114, 182, 0.78));
+}
+
+.ds4 .x.pressed {
+    filter: sepia(0.2) saturate(2.0) hue-rotate(228deg) brightness(1.28)
+        drop-shadow(0 0 7px rgba(192, 132, 252, 0.78));
+}
+
+.ds4 .y.pressed {
+    filter: sepia(0.2) saturate(1.8) hue-rotate(92deg) brightness(1.27)
+        drop-shadow(0 0 7px rgba(167, 243, 208, 0.75));
+}
+
+/* Analog sticks: pale lavender caps, with a violet edge when clicked. */
+.ds4 .stick {
+    filter: sepia(0.12) saturate(0.9) hue-rotate(220deg) brightness(1.12);
+    transition: filter 100ms ease;
+}
+
+.ds4 .stick.pressed.left,
+.ds4 .stick.pressed.right {
+    filter: sepia(0.18) saturate(1.55) hue-rotate(222deg) brightness(1.2)
+        drop-shadow(0 0 7px rgba(139, 92, 246, 0.72));
+}
+
+/* D-pad: twilight violet, with a clear iris glow on directional input. */
+.ds4 .face {
+    filter: sepia(0.25) saturate(1.4) hue-rotate(222deg) brightness(0.95);
+    transition: filter 90ms ease;
+}
+
+.ds4 .face.pressed {
+    filter: sepia(0.12) saturate(1.85) hue-rotate(222deg) brightness(1.2)
+        drop-shadow(0 0 6px rgba(167, 139, 250, 0.72));
+}
+
+/* Subtle focus-safe rendering; no layout or input behaviour changes. */
+.ds4 .button,
+.ds4 .face,
+.ds4 .stick,
+.ds4 .trigger,
+.ds4 .bumper,
+.ds4 .back,
+.ds4 .start,
+.ds4 .meta {
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+
+/* ==========================================================================
+   END CUSTOM VTUBER SKIN
+   ========================================================================== */
